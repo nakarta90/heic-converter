@@ -1,0 +1,18 @@
+# HEICConvert
+
+> Free online HEIC converter — convert HEIC files to JPG, PNG, WebP, PDF, and more.
+
+## Pages
+
+- / — Homepage with links to all converters
+- /heic-to-jpg — Convert HEIC to JPG
+- /heic-to-png — Convert HEIC to PNG
+- /heic-to-webp — Convert HEIC to WebP
+- /heic-to-pdf — Convert HEIC to PDF
+- /heic-to-gif — Convert HEIC to GIF
+- /heic-to-bmp — Convert HEIC to BMP
+- /heic-to-tiff — Convert HEIC to TIFF
+- /heic-to-svg — Convert HEIC to SVG
+- /heic-to-avif — Convert HEIC to AVIF
+- /heic-to-ico — Convert HEIC to ICO
+- /about — About the tool and privacy policy
